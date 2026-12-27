@@ -16,10 +16,9 @@ AI/ML • Full-Stack • Open Source
 
 ### what i'm doing
 
-- building real-world AI and full-stack projects
-- contributing to open source through GSSoC
-- exploring GenAI, LLMs, and practical AI applications
-- actively seeking AI/ML internships
+- developing AI-driven and full-stack applications
+- exploring Generative AI, LLMs, and autonomous AI agents
+- strengthening problem-solving skills through DSA
 ---
 
 ### tech
