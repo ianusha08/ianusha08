@@ -41,11 +41,9 @@ AI/ML • Full-Stack • Open Source
 
 | | project | what it is |
 |---|---------|------------|
-| 🔒 | [Voice AI Agent](https://github.com/ianusha08/murf-livekit-starter) | AI agent for learning and literacy |
-| 🤝 | [Hello Buddy](https://github.com/ianusha08/HB) | Mental wellness companion app with mood tracking calendar |
-| 🎧 | [Helpdesk UI](https://github.com/ianusha08/helpdesk-ui) | Clean support desk interface built in TypeScript |
----
-
+| 🔒 | [Voice AI Agent](https://github.com/ianusha08/murf-livekit-starter) | AI voice agent for learning and literacy |
+| 👁️ | [Intrusion Detection](https://github.com/ianusha08/restricted-area-intrusion-detection) | AI-powered restricted area monitoring and intrusion alerts |
+| 🏥 | [Medical RAG Verification](https://github.com/ianusha08/medical-rag-verification) | Framework for detecting medical AI hallucinations and verifying citations |
 
 ---
 
